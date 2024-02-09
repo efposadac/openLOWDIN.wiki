@@ -1,3 +1,5 @@
+Test equation $\hat{H} \Psi = E \Psi$
+
 What do we test when we do 'make test'?
 
 NOCI:
