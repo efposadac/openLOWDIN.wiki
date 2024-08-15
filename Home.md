@@ -10,3 +10,7 @@ What can we do in Lowdin? The current version of the code encompasses the follow
 * PT (PT2, PT3, PP3, RENPP3, OVGF)
 * NOCI
 
+Check the following papers for further information
+
+* 10.1002/qua.24500
+* 10.1002/qua.25705
