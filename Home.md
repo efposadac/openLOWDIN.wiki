@@ -6,7 +6,7 @@ What can we do in Lowdin? The current version of the code encompasses the follow
 * HF
 * DFT
 * MP2
-* CI (CIS, CISD, CIST, CISDTQ, FCI)
+* CI (CIS, CISD, CIST, CISDTQ, FCI, CIPSI)
 * PT (PT2, PT3, PP3, RENPP3, OVGF)
 * NOCI
 
